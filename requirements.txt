@@ -1,0 +1,15 @@
+# Core
+httpx==0.27.0
+beautifulsoup4==4.12.3
+pymongo==4.6.1
+python-dotenv==1.0.1
+pyyaml==6.0.1
+requests==2.31.0  # Added for downloader script
+playwright==1.42.0 # Added for gym scrapers
+transformers # For vLLM
+vllm # For vLLM
+rapidfuzz # For fuzzy matching
+
+# Development
+pytest==8.0.0
+trafilatura==1.8.0
